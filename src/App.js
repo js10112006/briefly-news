@@ -13,7 +13,8 @@ function App() {
   const [searchQuery, setSearchQuery]= useState('');
   const [articles, setArticles] = useState([]);
   const [loading, setLoading] = useState(false);
-
+  
+  // eslint-disable-next-line
   useEffect(() => {
     fetchNews();
   }, [selectedCategory]);

@@ -10,7 +10,7 @@ function Newscard({ article }){
                 <span className="card-source">{article.source.name}</span>
                 <h2 className="card-title">{article.title}</h2>
                 <p className="card-desc">{article.description}</p>
-                <a href={article.url} target="_blank" rel="nreferrer" className="card-link">
+                <a href={article.url} target="_blank" rel="noreferrer" className="card-link">
                     Read more →
                 </a>
             </div>
